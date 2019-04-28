@@ -57,12 +57,14 @@ OUTPUT:
                     "originDate": "2019-10-15",
                     "lastUpdate": "2018-10-16",
                     "description": "Pink dye hair"
+                    "status": "OPPEN"
                 },
                 {
                     "id": "a31d362a-2fa7-4e5e-9a22-9b555e829b17",
                     "originDate": "2019-10-15",
                     "lastUpdate": "2018-10-16",
                     "description": "Pink dye hair"
+                    "status": "OPPEN"
                 }
             ]
     },
