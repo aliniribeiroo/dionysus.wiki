@@ -18,14 +18,18 @@ output:
                 "originDate": "2017-04-28",
                 "lastUpdate": "2018-06-28",
                 "description": "Pink dye hair",
-                "status": "OPPEN"
+                "status": "OPPEN",
+                "value": 12552.22,
+                "locale": "en_US"
             },
             {
                 "id": "481bf6aa-a1d8-439b-8679-60f60a246209",
                 "originDate": "2017-04-28",
                 "lastUpdate": "2018-06-28",
                 "description": "Pink dye hair",
-                "status": "OPPEN"
+                "status": "OPPEN",
+                "value": 12552.22,
+                "locale": "en_US"
             }
         ]
     },
@@ -57,14 +61,18 @@ OUTPUT:
                     "originDate": "2019-10-15",
                     "lastUpdate": "2018-10-16",
                     "description": "Pink dye hair"
-                    "status": "OPPEN"
+                    "status": "OPPEN",
+                    "value": 12552.22,
+                    "locale": "en_US"
                 },
                 {
                     "id": "a31d362a-2fa7-4e5e-9a22-9b555e829b17",
                     "originDate": "2019-10-15",
                     "lastUpdate": "2018-10-16",
                     "description": "Pink dye hair"
-                    "status": "OPPEN"
+                    "status": "OPPEN",
+                    "value": 12552.22,
+                    "locale": "en_US"
                 }
             ]
     },
