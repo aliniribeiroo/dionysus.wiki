@@ -17,13 +17,15 @@ output:
                 "id": "d887bb09-c484-4f2a-973a-87ee24275c0c",
                 "originDate": "2017-04-28",
                 "lastUpdate": "2018-06-28",
-                "description": "Pink dye hair"
+                "description": "Pink dye hair",
+                "status": "OPPEN"
             },
             {
                 "id": "481bf6aa-a1d8-439b-8679-60f60a246209",
                 "originDate": "2017-04-28",
                 "lastUpdate": "2018-06-28",
-                "description": "Pink dye hair"
+                "description": "Pink dye hair",
+                 "status": "OPPEN"
             }
         ]
     },
