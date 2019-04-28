@@ -158,7 +158,7 @@ OUTPUT:
                 "locale": "en_US"
             }
         ],
-        "lastCredictCardPurchase": [
+        "lastCredictCardPurchase": 
             {
                 "id": "332fa5e0-93f0-41b1-9f48-b09b3c3839bf",
                 "establishment": {
@@ -170,7 +170,7 @@ OUTPUT:
                 "value": 25441.25,
                 "locale": "en_US"
             }
-        ]
+        
     },
     "errors": []
 }
