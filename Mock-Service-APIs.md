@@ -37,16 +37,9 @@ output:
 }
 ```
 
-* Busca todas as dividas de acordo com o CPF ou o range de data informado:
+* Busca todas as dividas:
 ```
-POST: {server}//mockA/getAllCPFDebts
-INPUT:
-{
-    "cpf":"123456458"
-    "initialDate": "2019-10-15",
-    "finalDate": "2018-10-16"
-}
-
+GET: {server}/mockA/getAllDebts
 OUTPUT:
 {
     "data": [
@@ -80,6 +73,41 @@ OUTPUT:
 }
 ```
 
+* Busca todas as dividas no range de data informado:
+```
+GET: {server}/mockA/getAllCPFDebts/{startDate}/{endDate}
+OUTPUT:
+{
+    "data": [
+        {
+            "id": "c716a69d-8214-49a1-a962-c35b325c830f",
+            "cpf": "88865500735",
+            "address": "Imaginary road, number 444, cep 8887858 - Unicorn City",
+            "fullname": "Pink Unicorn with id:88865500735",
+            "debts": [
+                {
+                    "id": "5a111953-692e-42cd-aee8-a0862ff9e5cf",
+                    "originDate": "2019-10-15",
+                    "lastUpdate": "2018-10-16",
+                    "description": "Pink dye hair"
+                    "status": "OPPEN",
+                    "value": 12552.22,
+                    "locale": "en_US"
+                },
+                {
+                    "id": "a31d362a-2fa7-4e5e-9a22-9b555e829b17",
+                    "originDate": "2019-10-15",
+                    "lastUpdate": "2018-10-16",
+                    "description": "Pink dye hair"
+                    "status": "OPPEN",
+                    "value": 12552.22,
+                    "locale": "en_US"
+                }
+            ]
+    },
+    "errors": []
+}
+```
 
 ### API desenvolvidas para a Mock que acessa a base de dados B
 
@@ -132,6 +160,72 @@ OUTPUT:
                 "locale": "en_US"
             }
         ]
+    },
+    "errors": []
+}
+```
+
+* Busca todas as informações dos bens e rendimentos no range de data informado:
+```
+GET: {server}/mockB/getCPFIncomeAndAssets/{startDate}/{endDate}
+OUTPUT:
+{
+    "data": {
+        "id": "2977e906-ac8f-4837-a7f7-43979b95fbf6",
+        "cpf": "666.666.666",
+        "birthYear": 1999,
+        "address": "Imaginary road, number 444, cep 8887858 - Unicorn City",
+        "lastUpdate": "2018-08-11",
+        "incomes": [
+            {
+                "id": "e3b943e0-ec35-41dd-b30a-e6956f3f20c8",
+                "type": "REGULAR_WORK",
+                "value": 8325.21,
+                "frequency": "MOUNTHLY",
+                "locale": "en_US"
+            }
+        ],
+        "assets": [
+            {
+                "id": "cb35a213-03a6-4c32-8d9b-5726802524d0",
+                "type": "APPARTMENT_IMMOVABLE_PROPERTY",
+                "value": 8325.21,
+                "locale": "en_US"
+            }
+         ]
+    },
+    "errors": []
+}
+```
+
+* Busca todas as informações dos bens e rendimentos encontrados na base de dados:
+```
+GET: {server}/mockB/getCPFIncomeAndAssets
+OUTPUT:
+{
+    "data": {
+        "id": "2977e906-ac8f-4837-a7f7-43979b95fbf6",
+        "cpf": "666.666.666",
+        "birthYear": 1999,
+        "address": "Imaginary road, number 444, cep 8887858 - Unicorn City",
+        "lastUpdate": "2018-08-11",
+        "incomes": [
+            {
+                "id": "e3b943e0-ec35-41dd-b30a-e6956f3f20c8",
+                "type": "REGULAR_WORK",
+                "value": 8325.21,
+                "frequency": "MOUNTHLY",
+                "locale": "en_US"
+            }
+        ],
+        "assets": [
+            {
+                "id": "cb35a213-03a6-4c32-8d9b-5726802524d0",
+                "type": "APPARTMENT_IMMOVABLE_PROPERTY",
+                "value": 8325.21,
+                "locale": "en_US"
+            }
+         ]
     },
     "errors": []
 }
