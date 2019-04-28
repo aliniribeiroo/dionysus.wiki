@@ -1,6 +1,6 @@
 Foi desenvolvida uma aplicação que servirá como mock, retornando as supostas informações dos serviços que acessam a base de dados A, e e C.
 
-# APIs desenvolvidas para a Mock que acessa a base de dados A
+### APIs desenvolvidas para a Mock que acessa a base de dados A
 
 * Busca todas as dividas de um CPF:
 ```
@@ -69,7 +69,7 @@ OUTPUT:
 ```
 
 
-# API desenvolvidas para a Mock que acessa a base de dados B
+### API desenvolvidas para a Mock que acessa a base de dados B
 
 
 * Busca todas as informações dos bens e rendimentos do CPF informado:
@@ -115,9 +115,9 @@ OUTPUT:
     },
     "errors": []
 }
+```
 
-
-# API desenvolvidas para a Mock que acessa a base de dados C:
+### API desenvolvidas para a Mock que acessa a base de dados C:
 
 * Busca todas as informações dos eventos relacionados ao CPF informado:
 ```
