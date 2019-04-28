@@ -25,7 +25,7 @@ output:
                 "originDate": "2017-04-28",
                 "lastUpdate": "2018-06-28",
                 "description": "Pink dye hair",
-                 "status": "OPPEN"
+                "status": "OPPEN"
             }
         ]
     },
