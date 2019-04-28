@@ -107,10 +107,18 @@ OUTPUT:
             }
         ],
         "assets": [
-            "CAR_MOVABLE_PROPERTY",
-            "CAR_MOVABLE_PROPERTY",
-            "MOTORCYCLE_MOVABLE_PROPERTY",
-            "HOME_IMMOVABLE_PROPERTY"
+            {
+                "id": "cb35a213-03a6-4c32-8d9b-5726802524d0",
+                "type": "APPARTMENT_IMMOVABLE_PROPERTY",
+                "value": 8325.21,
+                "locale": "en_US"
+            },
+            {
+                "id": "f2d5f8ad-14d0-4fac-9d7d-edfd442cf1e9",
+                "type": "APPARTMENT_IMMOVABLE_PROPERTY",
+                "value": 8325.21,
+                "locale": "en_US"
+            }
         ]
     },
     "errors": []
