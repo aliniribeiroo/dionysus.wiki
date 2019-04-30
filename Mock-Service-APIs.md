@@ -289,3 +289,53 @@ OUTPUT:
     "errors": []
 }
 ```
+
+* Dados da última busca pelo CPF
+```
+GET: {server}/mockC/getLastSearch/{cpf}
+OUTPUT:
+{
+    "data": {
+        "id": "1845d22d-4a6a-4935-9b45-dabcfdb519e4",
+        "date": "2012-11-05",
+        "establishment": {
+            "id": "b442a625-87ff-41b5-a241-53f93e7d433f",
+            "city": "São Paulo",
+            "name": "Xananana"
+        }
+    },
+    "errors": []
+}
+```
+
+* Movimentações financeiras do CPF
+```
+GET: {server}/mockC/getFinancialMovement/{cpf}
+OUTPUT:
+{
+    "data": [
+        {
+            "id": "b2e72d33-ae28-4714-8a21-2bed8a33de2e",
+            "description": "Alterou valores de purpurina do banco c para o banco d",
+            "date": "2011-02-27",
+            "value": 25441.25,
+            "locale": "en_US"
+        },
+        {
+            "id": "0662b95c-5a07-4ab4-9c2b-c97e721ca460",
+            "description": "Alterou valores de purpurina do banco c para o banco d",
+            "date": "2006-02-25",
+            "value": 25441.25,
+            "locale": "en_US"
+        },
+        {
+            "id": "01573f80-9e7e-4d76-bc44-4f8ef4935892",
+            "description": "Alterou valores de purpurina do banco c para o banco d",
+            "date": "2000-12-02",
+            "value": 25441.25,
+            "locale": "en_US"
+        }
+    ],
+    "errors": []
+}
+```
