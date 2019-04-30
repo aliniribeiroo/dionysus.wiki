@@ -1,7 +1,7 @@
 API que busca todas as dívidas de um CPF:
 
 ```
-URI:/diunysus/getDebts/{cpf}/{pagina}/{tamanho da pagina}
+URI:/dionysus/getDebts/{cpf}/{pagina}/{tamanho da pagina}
 OUTPUT (quando não encontra o dado):
 
 {
@@ -26,6 +26,23 @@ OUTPUT (quando o dado é encontrado):
             }
         ],
         "registerFound": 25
+    },
+    "errors": []
+}
+```
+
+API que traz as informações da última busca por um CPF:
+
+```
+URI:/dionysus/getLastSearch/{cpf}
+OUTPUT:
+{
+    "data": {
+        "date": "2003-10-13",
+        "establishment": {
+            "city": "São Paulo",
+            "name": "Loja das purpurinas"
+        }
     },
     "errors": []
 }
