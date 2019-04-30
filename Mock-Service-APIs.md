@@ -339,3 +339,24 @@ OUTPUT:
     "errors": []
 }
 ```
+
+* Última compra com o cartão de crédito do CPF
+```
+GET: {server}/mockC/getLastCredictCardPurchase/{cpf}
+OUTPUT:
+{
+    "data": {
+        "id": "e7133891-92fc-4054-9af3-a183fb9fb991",
+        "cpf": "22528136102",
+        "establishment": {
+            "id": "9d19b89f-aad3-4267-9f04-1bfd7416be97",
+            "city": "São Paulo",
+            "name": "Xananana"
+        },
+        "date": "2014-11-07",
+        "value": 25441.25,
+        "locale": "en_US"
+    },
+    "errors": []
+}
+```
