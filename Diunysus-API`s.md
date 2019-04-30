@@ -47,3 +47,53 @@ OUTPUT:
     "errors": []
 }
 ```
+
+API que retorna uma lista com as movimentações financeiras de um CPF:
+
+```
+URI:/dionysus/getFinancialMovement/{cpf}
+OUTPUT:
+{
+    "data": [
+        {
+            "description": "Alterou valores de purpurina do banco C para o banco D",
+            "date": "2000-03-21",
+            "value": 41.25,
+            "locale": "en_US"
+        },
+        {
+            "description": "Alterou valores de purpurina do banco V para o banco Z",
+            "date": "2005-10-19",
+            "value": 251.25,
+            "locale": "en_US"
+        },
+        {
+            "description": "Alterou valores de purpurina do banco D para o banco A",
+            "date": "2006-11-07",
+            "value": 25441.25,
+            "locale": "en_US"
+        }
+    ],
+    "errors": []
+}
+```
+
+
+API que traz os dados da última compra do cartão de crédito de um CPF:
+
+```
+URI:/dionysus/getLastCredictCardPurchase/{cpf}
+OUTPUT:
+{
+    "data": {
+        "establishment": {
+            "city": "São Paulo",
+            "name": "Loja das purpurinas"
+        },
+        "date": "2002-04-04",
+        "value": 25441.25,
+        "locale": "en_US"
+    },
+    "errors": []
+}
+```
