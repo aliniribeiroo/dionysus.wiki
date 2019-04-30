@@ -97,3 +97,35 @@ OUTPUT:
     "errors": []
 }
 ```
+
+API que retorna os rendimentos de um CPF:
+
+```
+URI:/dionysus/getCPFIncome/cpf}/{pagina}/{tamanho da pagina}
+OUTPUT (Quando a pessoa não tem nenhum rendimento no sistema):
+{
+    "data": {
+        "personName": "Pink Unicorn with id:22528136102",
+        "incomes": [],
+        "registerFound": 0
+    },
+    "errors": []
+}
+
+OUTPUT (Quando a pessoa tem rendimento no sistema):
+{
+    "data": {
+        "personName": "Pink Unicorn with id:22528136102",
+        "incomes": [
+            {
+                "type": "REGULAR_WORK",
+                "value": 8325.21,
+                "frequency": "MOUNTHLY",
+                "locale": "en_US"
+            }
+        ],
+        "registerFound": 0
+    },
+    "errors": []
+}
+```
