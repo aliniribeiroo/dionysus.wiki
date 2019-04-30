@@ -120,6 +120,7 @@ OUTPUT:
     "data": {
         "id": "2977e906-ac8f-4837-a7f7-43979b95fbf6",
         "cpf": "666.666.666",
+        "fullname": "Pink Unicorn with id:1234567",
         "birthYear": 1999,
         "address": "Imaginary road, number 444, cep 8887858 - Unicorn City",
         "lastUpdate": "2018-08-11",
@@ -173,6 +174,7 @@ OUTPUT:
     "data": {
         "id": "2977e906-ac8f-4837-a7f7-43979b95fbf6",
         "cpf": "666.666.666",
+        "fullname": "Pink Unicorn with id:1234567",
         "birthYear": 1999,
         "address": "Imaginary road, number 444, cep 8887858 - Unicorn City",
         "lastUpdate": "2018-08-11",
@@ -206,6 +208,7 @@ OUTPUT:
     "data": {
         "id": "2977e906-ac8f-4837-a7f7-43979b95fbf6",
         "cpf": "666.666.666",
+        "fullname": "Pink Unicorn with id:1234567",
         "birthYear": 1999,
         "address": "Imaginary road, number 444, cep 8887858 - Unicorn City",
         "lastUpdate": "2018-08-11",
