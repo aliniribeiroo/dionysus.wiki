@@ -1,3 +1,21 @@
+###Autenticação
+A API de autênticação é um pré requisito para a chamada das demais API`s do sistema, conforme descrito no arquivo README do projeto.
+```
+URI:/api/auth
+OUTPUT:
+{
+    "token": "eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbkBkaW9ueXN1cy5jb20iLCJyb2xlIjoiUk9MRV9BRE1JTiIsImNyZWF0ZWQiOjE1NTY3NDc4NDY2MTEsImV4cCI6MTU1NzM1MjY0Nn0.jx6iRuhJrS2bcM5KThX-cHYo3ehMVEvkHc8EyAjOHf2u_-pC6iv9PpNcKt3A2en8ffMAoeNIyYS6EwKID2HZBw",
+    "user": {
+        "id": "a52a2f04-aee1-11e8-98d0-529269fb1459",
+        "email": "admin@dionysus.com",
+        "password": null,
+        "profile": "ROLE_ADMIN",
+        "name": "Admin",
+        "activatedDate": "2019-05-01"
+    }
+}
+
+```
 API que busca todas as dívidas de um CPF:
 
 ```
