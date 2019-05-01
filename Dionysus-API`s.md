@@ -134,7 +134,7 @@ API que retorna os bens de um CPF:
 
 ```
 URI:/dionysus/getCPFAssets/cpf}/{pagina}/{tamanho da pagina}
-OUTPUT (Quando a pessoa não tem nenhum rendimento no sistema):
+OUTPUT (Quando a pessoa não tem nenhum bem no sistema):
 {
     "data": {
         "personName": "Pink Unicorn with id:22528136102",
@@ -159,4 +159,5 @@ OUTPUT (Quando a pessoa tem rendimento no sistema):
     },
     "errors": []
 }
+PS: Quando a pessoa não é encontrada na base de dados, é realizada uma solicitação para o Serviço B, solicitando os dados do CPF.
 ```
