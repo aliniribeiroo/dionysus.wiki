@@ -161,3 +161,18 @@ OUTPUT (Quando a pessoa tem rendimento no sistema):
 }
 PS: Quando a pessoa não é encontrada na base de dados, é realizada uma solicitação para o Serviço B, solicitando os dados do CPF.
 ```
+
+API retorna os pontos que um CPF possui
+
+```
+URI:/dionysus/CPFPoints/{cpf}
+OUTPUT:
+{
+    "data": {
+        "average": 500,
+        "age": 69,
+        "points": 625
+    },
+    "errors": []
+}
+```
