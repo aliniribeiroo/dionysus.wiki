@@ -15,6 +15,7 @@ OUTPUT:
     }
 }
 
+### API's de Negócio
 ```
 API que busca todas as dívidas de um CPF:
 
@@ -194,6 +195,8 @@ OUTPUT:
     "errors": []
 }
 ```
+
+### API para Auditoria
 
 API retorna todas as buscas feitas no Dionysus por um CPF (Apenas para Administradores do sistema)
 
