@@ -129,3 +129,34 @@ OUTPUT (Quando a pessoa tem rendimento no sistema):
     "errors": []
 }
 ```
+
+API que retorna os bens de um CPF:
+
+```
+URI:/dionysus/getCPFAssets/cpf}/{pagina}/{tamanho da pagina}
+OUTPUT (Quando a pessoa não tem nenhum rendimento no sistema):
+{
+    "data": {
+        "personName": "Pink Unicorn with id:22528136102",
+        "incomes": [],
+        "registerFound": 0
+    },
+    "errors": []
+}
+
+OUTPUT (Quando a pessoa tem rendimento no sistema):
+{
+    "data": {
+        "personName": "Pink Unicorn with id:22528136102",
+        "assets": [
+            {
+                "type": "APPARTMENT_IMMOVABLE_PROPERTY",
+                "value": 8325.21,
+                "locale": "en_US"
+            }
+        ],
+        "registerFound": 2
+    },
+    "errors": []
+}
+```
