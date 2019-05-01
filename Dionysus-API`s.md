@@ -176,3 +176,20 @@ OUTPUT:
     "errors": []
 }
 ```
+
+API retorna todas as buscas feitas no Dionysus por um CPF (Apenas para Administradores do sistema)
+
+```
+URI:/dionysus/searchHistory/{cpf}
+OUTPUT:
+{
+    "data": [
+        {
+            "username": "admin@dionysus.com",
+            "cpf": "192284262787",
+            "searchDate": "2019-05-01"
+        }
+    ],
+    "errors": []
+}
+```
