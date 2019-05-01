@@ -1,4 +1,4 @@
-###Autenticação
+### Autenticação
 A API de autênticação é um pré requisito para a chamada das demais API`s do sistema, conforme descrito no arquivo README do projeto.
 ```
 URI:/api/auth
